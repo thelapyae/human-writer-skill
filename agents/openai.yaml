@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Writer"
+  short_description: "Make AI-assisted writing sound human and specific"
+  default_prompt: "Use $human-writer to revise this draft so it reads like careful human writing while preserving facts and citations."
